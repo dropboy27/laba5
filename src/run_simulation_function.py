@@ -9,13 +9,13 @@ def run_simulation(steps: int = 20, seed: int | None = None) -> None:
         random.seed(seed)
     casino = Casino()
 
-    casino.add_player(Player("Хорус Луперкаль", 1000))
-    casino.add_player(Player("Фулгрим", 1500))
-    casino.add_player(Player("Мортарион", 800))
+    casino.add_player(Player("Человек1", 1000, 10))
+    casino.add_player(Player("Человек2", 1500, 10))
+    casino.add_player(Player("Человек3", 800, 10))
 
-    casino.add_goose(WarGoose("Леман Русс"))
-    casino.add_goose(HonkGoose("Сангвиний"))
-    casino.add_goose(Goose("Робаут Жиллиман"))
+    casino.add_goose(WarGoose("Гусь1"))
+    casino.add_goose(HonkGoose("Гусь2"))
+    casino.add_goose(Goose("Гусь3"))
 
     print(f"\n=== Симуляция казино на {steps} шагов ===\n")
 
